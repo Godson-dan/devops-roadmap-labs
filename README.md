@@ -25,3 +25,8 @@ Hands-on labs targeting high-ROI gaps from [roadmap.sh/devops](https://roadmap.s
 - [ ] Day 3: Prometheus alerting rules + Alertmanager
 - [ ] Day 4–5: ArgoCD GitOps sync on `kind`/`minikube` + Kubernetes Secrets
 - [ ] Weekend Capstone: Full documented architecture `README.md`
+
+
+To add issues and easily track progress:
+    run script: `./create_issues.sh`
+    Go to GitHub -> Projects -> New project -> pick Board -> create project (This will automatically add issues to the board)
